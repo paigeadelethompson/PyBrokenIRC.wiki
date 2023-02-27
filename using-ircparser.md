@@ -1,6 +1,6 @@
 # Using utils.IRCParser()
 
-**As of 22/02/2017 (1.2-dev), PyLink allows plugin creators to either parse command arguments themselves
+**As of 22/02/2017 (1.2-dev), PyBrokenIRC allows plugin creators to either parse command arguments themselves
 or use a sub-classed instance of [argparse.ArgumentParser()](https://docs.python.org/3/library/argparse.html)
 to parse their arguments.**
 

@@ -26,18 +26,18 @@
 <polygon fill="khaki" stroke="khaki" points="8,-8 8,-155 514,-155 514,-8 8,-8"/>
 <text text-anchor="middle" x="261" y="-139.8" font-family="Times,serif" font-size="14.00">Complete protocol modules (pylinkirc.protocols.*)</text>
 </g>
-<!-- PyLinkNetworkCore -->
-<g id="node1" class="node"><title>PyLinkNetworkCore</title>
+<!-- PyBrokenIRCNetworkCore -->
+<g id="node1" class="node"><title>PyBrokenIRCNetworkCore</title>
 <ellipse fill="white" stroke="white" cx="205" cy="-586" rx="84.485" ry="18"/>
-<text text-anchor="middle" x="205" y="-582.3" font-family="Times,serif" font-size="14.00">PyLinkNetworkCore</text>
+<text text-anchor="middle" x="205" y="-582.3" font-family="Times,serif" font-size="14.00">PyBrokenIRCNetworkCore</text>
 </g>
-<!-- PyLinkNetworkCoreWithUtils -->
-<g id="node2" class="node"><title>PyLinkNetworkCoreWithUtils</title>
+<!-- PyBrokenIRCNetworkCoreWithUtils -->
+<g id="node2" class="node"><title>PyBrokenIRCNetworkCoreWithUtils</title>
 <ellipse fill="white" stroke="white" cx="205" cy="-514" rx="119.679" ry="18"/>
-<text text-anchor="middle" x="205" y="-510.3" font-family="Times,serif" font-size="14.00">PyLinkNetworkCoreWithUtils</text>
+<text text-anchor="middle" x="205" y="-510.3" font-family="Times,serif" font-size="14.00">PyBrokenIRCNetworkCoreWithUtils</text>
 </g>
-<!-- PyLinkNetworkCore&#45;&gt;PyLinkNetworkCoreWithUtils -->
-<g id="edge1" class="edge"><title>PyLinkNetworkCore&#45;&gt;PyLinkNetworkCoreWithUtils</title>
+<!-- PyBrokenIRCNetworkCore&#45;&gt;PyBrokenIRCNetworkCoreWithUtils -->
+<g id="edge1" class="edge"><title>PyBrokenIRCNetworkCore&#45;&gt;PyBrokenIRCNetworkCoreWithUtils</title>
 <path fill="none" stroke="#111111" stroke-width="0.75" stroke-opacity="0.800000" d="M205,-567.697C205,-559.983 205,-550.712 205,-542.112"/>
 <polygon fill="#111111" fill-opacity="0.800000" stroke="#111111" stroke-width="0.75" stroke-opacity="0.800000" points="208.5,-542.104 205,-532.104 201.5,-542.104 208.5,-542.104"/>
 </g>
@@ -46,8 +46,8 @@
 <ellipse fill="white" stroke="white" cx="205" cy="-442" rx="55.7903" ry="18"/>
 <text text-anchor="middle" x="205" y="-438.3" font-family="Times,serif" font-size="14.00">IRCNetwork</text>
 </g>
-<!-- PyLinkNetworkCoreWithUtils&#45;&gt;IRCNetwork -->
-<g id="edge2" class="edge"><title>PyLinkNetworkCoreWithUtils&#45;&gt;IRCNetwork</title>
+<!-- PyBrokenIRCNetworkCoreWithUtils&#45;&gt;IRCNetwork -->
+<g id="edge2" class="edge"><title>PyBrokenIRCNetworkCoreWithUtils&#45;&gt;IRCNetwork</title>
 <path fill="none" stroke="#111111" stroke-width="0.75" stroke-opacity="0.800000" d="M205,-495.697C205,-487.983 205,-478.712 205,-470.112"/>
 <polygon fill="#111111" fill-opacity="0.800000" stroke="#111111" stroke-width="0.75" stroke-opacity="0.800000" points="208.5,-470.104 205,-460.104 201.5,-470.104 208.5,-470.104"/>
 </g>

@@ -1,13 +1,13 @@
-# PyLink hooks reference
+# PyBrokenIRC hooks reference
 
 ***Last updated for 3.1-dev (2021-06-13).***
 
-In PyLink, protocol modules communicate with plugins through a system of hooks. This has the benefit of being IRCd-independent, allowing most plugins to function regardless of the IRCd being used.
+In PyBrokenIRC, protocol modules communicate with plugins through a system of hooks. This has the benefit of being IRCd-independent, allowing most plugins to function regardless of the IRCd being used.
 Each hook payload is formatted as a Python `list`, with three arguments: `numeric`, `command`, and `args`.
 
 1) **numeric**: The sender of the hook payload (normally a UID or SID).
 
-2) **command**: The command name (hook name) of the payload. These are *always* UPPERCASE, and those starting with "PYLINK_" indicate hooks sent out by PyLink IRC objects themselves (i.e. they don't require protocol modules to handle them).
+2) **command**: The command name (hook name) of the payload. These are *always* UPPERCASE, and those starting with "PYLINK_" indicate hooks sent out by PyBrokenIRC IRC objects themselves (i.e. they don't require protocol modules to handle them).
 
 3) **args**: The hook data (args), a Python `dict`, with different data keys and values depending on the command given.
 
@@ -23,7 +23,7 @@ On UnrealIRCd, because SETHOST is mapped to CHGHOST, `:jlu5 SETHOST blah` would 
 
 - `['001ZJZW01', 'CHGHOST', {'ts': 1451174512, 'target': '001ZJZW01', 'newhost': 'blah'}]`
 
-Some hooks, like MODE, are more complex and can include the entire state of a channel. This will be further described later. `:jlu5 MODE #chat +o PyLink-devel` is converted into (pretty-printed for readability):
+Some hooks, like MODE, are more complex and can include the entire state of a channel. This will be further described later. `:jlu5 MODE #chat +o PyBrokenIRC-devel` is converted into (pretty-printed for readability):
 
 ```
 ['001ZJZW01',
@@ -36,7 +36,7 @@ Some hooks, like MODE, are more complex and can include the entire state of a ch
 
 ## Core hooks
 
-These following hooks, sent with their correct data keys, are required for PyLink's basic functioning.
+These following hooks, sent with their correct data keys, are required for PyBrokenIRC's basic functioning.
 
 - **ENDBURST**: `{}`
     - The hook data here is empty.
@@ -129,7 +129,7 @@ The following hooks represent regular IRC commands sent between servers.
     - As of 1.1.x, SAVE is also used internally to alert plugins of nick collisions, when protocol modules receive a user introduction for a nick that already exists.
 
 - **SVSNICK**: `{'target': 'UID1', 'newnick': 'abcd'}`
-    - PyLink does not comply with SVSNICK requests, but instead forwards it to plugins that listen for it.
+    - PyBrokenIRC does not comply with SVSNICK requests, but instead forwards it to plugins that listen for it.
     - Relay, for example, treats SVSNICK as a cue to force tag nicks.
 
 - **VERSION**: `{}`
@@ -138,7 +138,7 @@ The following hooks represent regular IRC commands sent between servers.
 
 - **WHOIS**: `{'target': 'UID1'}`
     - On protocols supporting it (everything except InspIRCd), the WHOIS command is sent between servers for remote WHOIS requests.
-    - PyLink has built-in handling for this via `coremods/handlers.py` - plugins wishing to add custom WHOIS text should use the PYLINK_CUSTOM_WHOIS hook below.
+    - PyBrokenIRC has built-in handling for this via `coremods/handlers.py` - plugins wishing to add custom WHOIS text should use the PYLINK_CUSTOM_WHOIS hook below.
 
 ## Hooks that don't map to IRC commands
 Some hooks do not map directly to IRC commands, but to events that protocol modules should handle.
