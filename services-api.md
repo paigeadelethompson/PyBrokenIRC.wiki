@@ -1,4 +1,4 @@
-# PyBrokenIRC Services Bot API
+# ~~PyBrokenIRC Services Bot API~~
 
 The goal of PyBrokenIRC's Services API is to make writing custom services easier. It is able to automatically spawn service bots on connect, handle rejoins on kill and kick, and expose a way for plugins to bind commands to various services bots. It also handles U-line servprotect modes when enabled and supported on a particular network (i.e. the `protect_services` option).
 
